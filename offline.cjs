@@ -24,7 +24,7 @@ const js = outputFiles
   .text.replace(/<\/script/gi, "<\\/script");
 fs.writeFileSync(
   "Omsk.html",
-  '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Омская область · Атлас экономики</title><style>' +
+  '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Анализ данных об экономике Омской области</title><style>' +
     outputFiles.find((x) => x.path.endsWith(".css")).text +
     '</style><body><main-root style="display:block"></main-root><script>' +
     js +

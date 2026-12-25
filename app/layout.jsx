@@ -2,7 +2,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "./style.css";
 export const metadata = {
-  title: "Омская область · Атлас экономики",
+  title: "Анализ данных об экономике Омской области",
   description:
     "Исследование экономики Омской области по данным статистики, реестров, вакансий и OpenStreetMap",
 };

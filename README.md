@@ -1,4 +1,4 @@
-# Атлас экономики Омской области
+# Анализ данных об экономике Омской области
 
 ## Просмотр
 [Сайт](https://danya-programmer.github.io/omsk-economy-atlas/) · [Отчёт PDF, 12 страниц](docs/Omsk-report.pdf) · [Таблицы CSV](public/)
