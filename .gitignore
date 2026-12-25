@@ -1,0 +1,6 @@
+.next/
+node_modules/
+Omsk.html
+Omsk-report.pdf
+test*.png
+.env*
